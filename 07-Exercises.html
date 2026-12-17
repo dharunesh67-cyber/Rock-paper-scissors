@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Document</title>
+</head>
+
+<body>
+  <button onclick="greet()">I'm Yours</button>
+  <input type="text" placeholder="Enter your name"><button onclick="greet()">Submit</button>
+
+  <script>
+    function greet (name){
+      if(!name){
+        console.log('Hi there!');
+      }else{
+      console.log(`hello ${name}!`);
+      }
+    }
+    greet('dharun');
+    greet('kavi');
+    greet();
+
+    function convertToFahrenheit(celsius){
+      return (celsius*9/5)+10;
+    }
+
+    function convertToCelsius(fahrenheit){
+      return (fahrenheit -32)*5/9;
+    }
+    function convertTemperature(degrees, unit){
+      if (unit === 'c'){
+        const result = convertToFahrenheit(degrees);
+        return`${result}F`
+      }else if (unit ==='F'){
+        const result = convertToCelsius(degrees);
+        return`${result}C`
+      }
+    }
+    console.log(convertTemperature(25,'c'));
+    console.log(convertTemperature(86,'F'));
+  </script>
+  
+
+  
+</body>
+</html>
